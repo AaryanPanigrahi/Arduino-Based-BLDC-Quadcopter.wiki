@@ -13,9 +13,9 @@ Main Frame With BLDC
 </p>
 
 <p align="center">
-  <img src="https://github.com/AaryanPanigrahi/Arduino-Based-BLDC-Quadcopter/blob/116e96cccb11043eda77e4736436e5b6bb758431/Media/Setting%20up%20the%20Frame%202.jpg" width="300">
+  <img src="https://github.com/AaryanPanigrahi/Arduino-Based-BLDC-Quadcopter/blob/116e96cccb11043eda77e4736436e5b6bb758431/Media/Setting%20up%20the%20Frame%20.jpg" width="300">
 <br>
-Setting up the Frame 2
+Setting up the Frame
 </p>
 
 <p align="center">
