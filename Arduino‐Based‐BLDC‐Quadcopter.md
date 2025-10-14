@@ -2,6 +2,8 @@
 
 A dual-stage drone development project evolving from a teenage challenge to a real-world Search & Rescue solution
 
+---
+
 ### **Stage 1**
 Started as a bored teenager wanting to tackle something difficult. Using scrap materials and a 3D-printed frame, attempted to build a drone on Arduino Uno because "the industry had it too easy."
 
